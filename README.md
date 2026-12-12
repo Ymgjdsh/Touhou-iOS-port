@@ -2,10 +2,10 @@
   <img src="https://raw.githubusercontent.com/Ymgjdsh/th06-ios-port/main/ios/Assets.xcassets/AppIcon.appiconset/Icon-1024.png" width="120" alt="TH06 iOS Port 图标" />
 </p>
 
-<h1 align="center">Ymgjdsh · 东方 Project 移植索引</h1>
+<h1 align="center">iOS 东方 Project 移植索引</h1>
 
 <p align="center">
-  <strong>把弹幕带到掌心。</strong><br />
+  <strong>所有项目均使用AI辅助，不一定保证质量。</strong><br />
   东方 Project 系列 iOS 移植与相关实验项目，一站式导航。
 </p>
 
